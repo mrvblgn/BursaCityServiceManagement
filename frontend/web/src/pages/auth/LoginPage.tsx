@@ -93,6 +93,9 @@ export const LoginPage: React.FC = () => {
             <Typography variant="body2" color="text.secondary" align="center" sx={{ mt: 0.5 }}>
               Hizmet ve Talep Yönetim Sistemi Girişi
             </Typography>
+            <Alert severity="info" sx={{ mt: 2 }}>
+              Kişisel demo projesidir. Bursa Büyükşehir Belediyesi'nin resmî uygulaması değildir.
+            </Alert>
           </Box>
 
           {error && (
