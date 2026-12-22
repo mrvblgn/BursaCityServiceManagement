@@ -98,14 +98,14 @@ stateDiagram-v2
 
     New --> Reviewing : Manager Starts Review
     New --> Rejected : Manager Rejects Request
-    New --> Cancelled : Citizen Cancels Request
+    New --> Cancelled : Cancelled (planlanan)
 
     Reviewing --> Assigned : Manager Assigns (Dept + Employee + Priority)
     Reviewing --> Rejected : Manager Rejects Request
-    Reviewing --> Cancelled : Citizen Cancels Request
+    Reviewing --> Cancelled : Cancelled (planlanan)
 
     Assigned --> InProgress : Assigned Employee Starts Work
-    Assigned --> Cancelled : Citizen Cancels Request
+    Assigned --> Cancelled : Cancelled (planlanan)
 
     InProgress --> Resolved : Employee Resolves (with Note)
 
@@ -123,7 +123,7 @@ Detaylı durum geçiş kuralları ve rol yetkileri [docs/business/request-workfl
 
 ## Roller ve Yetkilendirme
 
-- **Vatandaş (`Citizen`)**: Yeni hizmet talebi oluşturabilir, kendi taleplerini listeleyebilir, talep sürecini takip edebilir ve henüz işleme alınmamış talebini iptal edebilir.
+- **Vatandaş (`Citizen`)**: Yeni hizmet talebi oluşturabilir, kendi taleplerini listeleyebilir, talep sürecini takip edebilir.
 - **Yönetici (`Manager`)**: Tüm belediye taleplerini izleyebilir, inceleme başlatabilir, talebi birime/saha personeline atayabilir, öncelik belirleyebilir, uygun olmayan talepleri gerekçe ile reddedebilir veya tamamlanan talepleri kapatabilir/yeniden açabilir.
 - **Saha Personeli (`Employee`)**: Kendisine atanan görevleri görüntüleyebilir, işi başlatabilir (`InProgress`) ve çözüm notu ekleyerek tamamlayabilir (`Resolved`).
 - **Sistem Yöneticisi (`Admin`)**: Sistem geneli birim, kategori ve kullanıcı yönetimi yetkilerine sahiptir.
